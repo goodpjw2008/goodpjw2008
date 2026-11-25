@@ -45,10 +45,10 @@
 - **프로젝트보고서** — [AI_봇_2종_구현_및_국제_플랫폼_최상위권_성적_달성.pdf](./projects/AI_봇_2종_구현_및_국제_플랫폼_최상위권_성적_달성.pdf)
 - **저장소** — [https://github.com/goodpjw2008/Project_AI-Bots-CodinGame](https://github.com/goodpjw2008/Project_AI-Bots-CodinGame)
 
-### ⑤ Kaggle(캐글) 대회 참여 프로젝트 성적 (2026.11.22(일) 기준)
-- [Kaggle 프로필 (goodpjw2008)](https://www.kaggle.com/goodpjw2008) — Competitions Expert 3,328/224,232 (상위 1.5%, 은메달 1개 · 동메달 1개), Notebooks Expert 100/57,157 (상위 0.2%, 금메달 1개 · 은메달 5개 · 동메달 14개)
+### ⑤ Kaggle(캐글) 대회 참여 프로젝트 성적 (2026.11.25(수) 기준)
+- [Kaggle 프로필 (goodpjw2008)](https://www.kaggle.com/goodpjw2008) — Competitions Expert 3,330/224,217 (상위 1.5%, 은메달 1개 · 동메달 1개), Notebooks Master 75/57,076 (상위 0.1%, 금메달 1개 · 은메달 10개 · 동메달 13개)
 
-  <img src="./projects/Kaggle_Profile_20261122.png" alt="Kaggle 프로필 goodpjw2008" width="720"/>
+  <img src="./projects/Kaggle_Profile_20261125.png" alt="Kaggle 프로필 goodpjw2008" width="720"/>
 
 - 주요 대회 참여 성적
 
