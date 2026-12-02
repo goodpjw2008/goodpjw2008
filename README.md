@@ -24,6 +24,12 @@
 ### ① AI 안전운전 레벨업 - 우회전과 어린이보호구역 일시정지 연습편
 - **주요내용** — AI를 활용하여 레벨업을 하며 안전운전 마스터를 목표로 합니다. 이번 편은 가장 헷갈리고 지키기 어려운 우회전과 어린이보호구역 신호 없는 횡단보도 일시정지를 집중 훈련합니다.
 - **수상** — 🏆 제5회 2026 대한민국 고등학생 AI·SW 개발 공모전 **대상** (기술혁신 부문, 부총리 겸 과학기술정보통신부장관상)
+- **관련 자료** — [최종 결과발표(한국인공지능·소프트웨어산업협회)](https://www.kosa.ai.kr/site/sw/ex/board/View.do?cbIdx=292&bcIdx=67034&searchExt1=) · [전자신문 보도](https://www.etnews.com/20261202000377)
+
+  <img src="./awards/aisw_highschool_contest_grand_prize_2026.jpg" alt="2026 대한민국 고등학생 AI·SW 개발 공모전 대상 기념촬영" width="700"/>
+
+  사진 출처: [전자신문](https://www.etnews.com/20261202000377) — 대상 수상팀 기념촬영 (오른쪽이 한국디지털미디어고 'AI안전운전레벨업'팀)
+
 - **저장소** — [https://github.com/goodpjw2008/Project_AI-SafeDriveLevelup](https://github.com/goodpjw2008/Project_AI-SafeDriveLevelup)
 - **서비스 주소** — [https://safedrive.ai.kr](https://safedrive.ai.kr)
 - **QR코드** — 휴대폰 카메라로 찍으면 설치 없이 바로 연습할 수 있습니다
