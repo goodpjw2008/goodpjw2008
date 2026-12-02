@@ -28,8 +28,6 @@
 
   <img src="./awards/aisw_highschool_contest_grand_prize_2026.jpg" alt="2026 대한민국 고등학생 AI·SW 개발 공모전 대상 기념촬영" width="700"/>
 
-  사진 출처: [전자신문](https://www.etnews.com/20261202000377) — 대상 수상팀 기념촬영 (오른쪽이 한국디지털미디어고 'AI안전운전레벨업'팀)
-
 - **저장소** — [https://github.com/goodpjw2008/Project_AI-SafeDriveLevelup](https://github.com/goodpjw2008/Project_AI-SafeDriveLevelup)
 - **서비스 주소** — [https://safedrive.ai.kr](https://safedrive.ai.kr)
 - **QR코드** — 휴대폰 카메라로 찍으면 설치 없이 바로 연습할 수 있습니다
@@ -117,8 +115,6 @@
 <details><summary>$\color{#0969da}{\textsf{증빙보기}}$</summary>
 
 <img src="./awards/aisw_highschool_contest_grand_prize_2026.jpg" alt="2026 대한민국 고등학생 AI·SW 개발 공모전 대상 기념촬영" width="700"/>
-
-사진 출처: [전자신문](https://www.etnews.com/20261202000377) — 대상 수상팀 기념촬영 (오른쪽이 한국디지털미디어고 'AI안전운전레벨업'팀)
 
 </details>
 

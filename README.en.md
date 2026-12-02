@@ -28,8 +28,6 @@
 
   <img src="./awards/aisw_highschool_contest_grand_prize_2026.jpg" alt="Grand Prize winners, 2026 Korea High School AI·SW Development Contest" width="700"/>
 
-  Photo: [Electronic Times (etnews)](https://www.etnews.com/20261202000377) — grand prize winning teams (right: Korea Digital Media High School "AI Safe Driving Level-Up" team)
-
 - **Repository** — [https://github.com/goodpjw2008/Project_AI-SafeDriveLevelup](https://github.com/goodpjw2008/Project_AI-SafeDriveLevelup)
 - **Service** — [https://safedrive.ai.kr](https://safedrive.ai.kr)
 - **QR code** — Scan with your phone camera to start practicing right away, no installation needed
@@ -117,8 +115,6 @@
 <details><summary>$\color{#0969da}{\textsf{View evidence}}$</summary>
 
 <img src="./awards/aisw_highschool_contest_grand_prize_2026.jpg" alt="Grand Prize winners, 2026 Korea High School AI·SW Development Contest" width="700"/>
-
-Photo: [Electronic Times (etnews)](https://www.etnews.com/20261202000377) — grand prize winning teams (right: Korea Digital Media High School "AI Safe Driving Level-Up" team)
 
 </details>
 
