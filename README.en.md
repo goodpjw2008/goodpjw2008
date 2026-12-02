@@ -23,6 +23,7 @@
 
 ### ① AI Safe Driving Level-Up — Right Turns and School Zone Full Stops
 - **Overview** — An AI-assisted service that helps drivers level up toward safe-driving mastery. This edition focuses on the two rules drivers find most confusing and hardest to keep: right turns, and full stops at unsignalized crosswalks in school zones.
+- **Award** — 🏆 **Grand Prize**, 5th 2026 Korea High School AI·SW Development Contest (Technology Innovation category; Deputy Prime Minister and Minister of Science and ICT Award)
 - **Repository** — [https://github.com/goodpjw2008/Project_AI-SafeDriveLevelup](https://github.com/goodpjw2008/Project_AI-SafeDriveLevelup)
 - **Service** — [https://safedrive.ai.kr](https://safedrive.ai.kr)
 - **QR code** — Scan with your phone camera to start practicing right away, no installation needed
@@ -102,7 +103,20 @@
 
 # 3. Awards
 
-### ① 2026 — 3rd International Olympiad in Artificial Intelligence (IOAI): Individual Bronze Medal · 9th in Team Challenge
+### ① 2026 — Grand Prize, 5th 2026 Korea High School AI·SW Development Contest (Deputy Prime Minister and Minister of Science and ICT Award)
+- Grand Prize in the Technology Innovation category for "AI Safe Driving Level-Up", a 3D driving simulator for learning safe right turns and school-zone driving with AI (IT & Business Management Industry Skills Council; lead organization: Korea Artificial Intelligence & Software Industry Association)
+- Award ceremony: Dec 2, 2026, at the 11th Korea Software Expo "AI×SoftWave 2026" (COEX, Seoul)
+- References — [Official results (KOSA, Korean)](https://www.kosa.ai.kr/site/sw/ex/board/View.do?cbIdx=292&bcIdx=67034&searchExt1=) · [Electronic Times photo report (Korean)](https://www.etnews.com/20261202000377)
+
+<details><summary>$\color{#0969da}{\textsf{View evidence}}$</summary>
+
+<img src="./awards/aisw_highschool_contest_grand_prize_2026.jpg" alt="Grand Prize winners, 2026 Korea High School AI·SW Development Contest" width="700"/>
+
+Photo: [Electronic Times (etnews)](https://www.etnews.com/20261202000377) — grand prize winning teams (right: Korea Digital Media High School "AI Safe Driving Level-Up" team)
+
+</details>
+
+### ② 2026 — 3rd International Olympiad in Artificial Intelligence (IOAI): Individual Bronze Medal · 9th in Team Challenge
 - International Olympiad in Artificial Intelligence (Aug 2–8, 2026, Astana, Kazakhstan); bronze medal in the individual contest, Korean delegation 9th in the team challenge
 
 <details><summary>$\color{#0969da}{\textsf{View evidence}}$</summary>
@@ -113,7 +127,7 @@
 
 </details>
 
-### ② 2026 — Selected for the Korean National Team, 3rd International Olympiad in Artificial Intelligence (IOAI)
+### ③ 2026 — Selected for the Korean National Team, 3rd International Olympiad in Artificial Intelligence (IOAI)
 - Recognized as a member of the Korean national team for the 3rd IOAI (Korea AI Olympiad Organizing Committee)
 
 <details><summary>$\color{#0969da}{\textsf{View evidence}}$</summary>
@@ -122,7 +136,7 @@
 
 </details>
 
-### ③ 2026 — Korea AI Olympiad (KOAI) Silver Award
+### ④ 2026 — Korea AI Olympiad (KOAI) Silver Award
 - Korea AI Olympiad 2026, High School Division, Silver Award (Korea AI Olympiad Organizing Committee)
 
 <details><summary>$\color{#0969da}{\textsf{View evidence}}$</summary>
@@ -131,7 +145,7 @@
 
 </details>
 
-### ④ 2026 — NYPC Final Round Silver (3rd Place)
+### ⑤ 2026 — NYPC Final Round Silver (3rd Place)
 - 2026 NEXON YOUNG PROGRAMMERS CUP Rookie Track Final Round, Silver (3rd place); hosted by NEXON Korea and NEXON Foundation
 
 <details><summary>$\color{#0969da}{\textsf{View evidence}}$</summary>
@@ -142,7 +156,7 @@
 
 </details>
 
-### ⑤ 2026 — 7th Youth IT Contest, Artificial Intelligence Division Gold Award (3rd Place)
+### ⑥ 2026 — 7th Youth IT Contest, Artificial Intelligence Division Gold Award (3rd Place)
 - 2026 7th Youth IT Contest, Artificial Intelligence Youth Division, Gold Award; hosted by the Korea Information Technology Promotion Agency
 
 <details><summary>$\color{#0969da}{\textsf{View evidence}}$</summary>
@@ -151,7 +165,7 @@
 
 </details>
 
-### ⑥ 2026 — Asia-Pacific Informatics Olympiad (APIO) (7th in Korea)
+### ⑦ 2026 — Asia-Pacific Informatics Olympiad (APIO) (7th in Korea)
 - 7th in Korea, 95th internationally; Asia-Pacific regional algorithm competition
 
 <details><summary>$\color{#0969da}{\textsf{View evidence}}$</summary>
@@ -160,7 +174,7 @@
 
 </details>
 
-### ⑦ 2026 — Youth IT Contest, Algorithm High School Division Gold Award (3rd Place, Korea Information Technology Promotion Agency)
+### ⑧ 2026 — Youth IT Contest, Algorithm High School Division Gold Award (3rd Place, Korea Information Technology Promotion Agency)
 - 6th Youth IT Contest (Algorithm, High School Division); evaluates algorithm design and implementation skills
 
 <details><summary>$\color{#0969da}{\textsf{View evidence}}$</summary>
@@ -169,7 +183,7 @@
 
 </details>
 
-### ⑧ 2025 — K-EDU Creativity Competition Grand Prize (1st Place, Minister of Science and ICT)
+### ⑨ 2025 — K-EDU Creativity Competition Grand Prize (1st Place, Minister of Science and ICT)
 - Carried out a creative AI/SW-based problem-solving project, from idea planning to implementation, applying computational thinking and problem solving
 
 <details><summary>$\color{#0969da}{\textsf{View evidence}}$</summary>
@@ -178,7 +192,7 @@
 
 </details>
 
-### ⑨ 2025 — Youth IT Contest, Algorithm High School Division Gold Award (3rd Place, Korea Information Technology Promotion Agency)
+### ⑩ 2025 — Youth IT Contest, Algorithm High School Division Gold Award (3rd Place, Korea Information Technology Promotion Agency)
 - 4th Youth IT Contest (Algorithm, High School Division); evaluates algorithm design and implementation skills
 
 <details><summary>$\color{#0969da}{\textsf{View evidence}}$</summary>
@@ -187,7 +201,7 @@
 
 </details>
 
-### ⑩ 2025 — Korea Olympiad in Informatics (KOI) Round 2, High School Division (Silver, Chair of the Informatics Olympiad Committee)
+### ⑪ 2025 — Korea Olympiad in Informatics (KOI) Round 2, High School Division (Silver, Chair of the Informatics Olympiad Committee)
 - 42nd KOI Round 2; problem solving with data structures and various algorithms, including time complexity optimization
 
 <details><summary>$\color{#0969da}{\textsf{View evidence}}$</summary>
@@ -196,7 +210,7 @@
 
 </details>
 
-### ⑪ 2025 — ICT Award Korea, Discrete Mathematics High School Division (Silver, 3rd Place, President of the Korea Information Processing Society)
+### ⑫ 2025 — ICT Award Korea, Discrete Mathematics High School Division (Silver, 3rd Place, President of the Korea Information Processing Society)
 - 22nd ICT Award Korea (Discrete Mathematics, High School Division); problem solving based on discrete mathematics and logical reasoning, using mathematical modeling, computational thinking, and algorithmic approaches
 
 <details><summary>$\color{#0969da}{\textsf{View evidence}}$</summary>
@@ -205,7 +219,7 @@
 
 </details>
 
-### ⑫ 2024 — Korea Olympiad in Informatics (KOI) Round 2, High School Division (Bronze, Chair of the Informatics Olympiad Committee)
+### ⑬ 2024 — Korea Olympiad in Informatics (KOI) Round 2, High School Division (Bronze, Chair of the Informatics Olympiad Committee)
 - 41st KOI Round 2; problem solving with data structures and various algorithms, including time complexity optimization
 
 <details><summary>$\color{#0969da}{\textsf{View evidence}}$</summary>
@@ -214,7 +228,7 @@
 
 </details>
 
-### ⑬ 2024 — Academic Excellence Award in Programming (Principal, Korea Digital Media High School)
+### ⑭ 2024 — Academic Excellence Award in Programming (Principal, Korea Digital Media High School)
 - Academic Excellence Award in Programming, 2nd semester of the 2024 school year; outstanding achievement in programming courses, strengthening algorithm and coding skills
 
 <details><summary>$\color{#0969da}{\textsf{View evidence}}$</summary>
@@ -223,7 +237,7 @@
 
 </details>
 
-### ⑭ 2023 — Shinsegae-KAIST Science Olympiad (Excellence Award, 2nd Place, Daejeon Shinsegae Co., Ltd.)
+### ⑮ 2023 — Shinsegae-KAIST Science Olympiad (Excellence Award, 2nd Place, Daejeon Shinsegae Co., Ltd.)
 - Shinsegae-KAIST Science Olympiad, Middle School Division, Excellence Award in robot coding; interdisciplinary thinking grounded in science and math, creative problem solving
 
 <details><summary>$\color{#0969da}{\textsf{View evidence}}$</summary>
@@ -232,7 +246,7 @@
 
 </details>
 
-### ⑮ 2023 — School Creative Invention Inquiry Activity (Merit Award, Principal, Munseong Middle School)
+### ⑯ 2023 — School Creative Invention Inquiry Activity (Merit Award, Principal, Munseong Middle School)
 - Took part in creative idea exploration and problem-solving activities, developing ideas from multiple perspectives
 
 <details><summary>$\color{#0969da}{\textsf{View evidence}}$</summary>
@@ -241,7 +255,7 @@
 
 </details>
 
-### ⑯ 2021 — School Creative Computing Competition (Grand Award, 1st Place, Principal, Seongnam Seo Middle School)
+### ⑰ 2021 — School Creative Computing Competition (Grand Award, 1st Place, Principal, Seongnam Seo Middle School)
 - Carried out a problem-solving project based on computational thinking, strengthening programming and logical reasoning, and implementing algorithms through creative approaches
 
 <details><summary>$\color{#0969da}{\textsf{View evidence}}$</summary>
@@ -250,7 +264,7 @@
 
 </details>
 
-### ⑰ 2021 — Korea Mathematics Assessment (KMA) (Gold Award, Director of the Korea Mathematics Assessment Institute)
+### ⑱ 2021 — Korea Mathematics Assessment (KMA) (Gold Award, Director of the Korea Mathematics Assessment Institute)
 - Excellent mathematical thinking and problem-solving skills, strengthening logical and analytical abilities and math-based computing skills
 
 <details><summary>$\color{#0969da}{\textsf{View evidence}}$</summary>
