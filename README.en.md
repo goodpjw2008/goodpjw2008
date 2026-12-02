@@ -104,7 +104,7 @@
 # 3. Awards
 
 ### ① 2026 — Grand Prize, 5th 2026 Korea High School AI·SW Development Contest (Deputy Prime Minister and Minister of Science and ICT Award)
-- Grand Prize in the Technology Innovation category for "AI Safe Driving Level-Up", a 3D driving simulator for learning safe right turns and school-zone driving with AI (IT & Business Management Industry Skills Council; lead organization: Korea Artificial Intelligence & Software Industry Association)
+- Grand Prize in the Technology Innovation category for "AI Safe Driving Level-Up", a 3D driving simulator for learning safe right turns and school-zone driving with AI
 - Award ceremony: Dec 2, 2026, at the 11th Korea Software Expo "AI×SoftWave 2026" (COEX, Seoul)
 - References — [Official results (KOSA, Korean)](https://www.kosa.ai.kr/site/sw/ex/board/View.do?cbIdx=292&bcIdx=67034&searchExt1=) · [Electronic Times photo report (Korean)](https://www.etnews.com/20261202000377)
 
