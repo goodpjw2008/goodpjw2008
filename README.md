@@ -123,6 +123,8 @@
 
 <img src="./awards/ioai_bronze_medel.png" alt="IOAI 2026 Korean delegation" width="720"/>
 
+<img src="./awards/ioai_bronze_medal3.png" alt="IOAI 2026 individual photo with the Korean flag" width="458"/>
+
 <details><summary>$\color{#0969da}{\textsf{View evidence}}$</summary>
 
 <img src="./awards/ioai_bronze_model2.png" alt="IOAI individual bronze medal and 9th in team challenge" width="720"/>

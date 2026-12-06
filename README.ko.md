@@ -123,6 +123,8 @@
 
 <img src="./awards/ioai_bronze_medel.png" alt="IOAI 2026 대한민국 대표단" width="720"/>
 
+<img src="./awards/ioai_bronze_medal3.png" alt="IOAI 2026 태극기 개인 사진" width="458"/>
+
 <details><summary>$\color{#0969da}{\textsf{증빙보기}}$</summary>
 
 <img src="./awards/ioai_bronze_model2.png" alt="IOAI 개인전 동메달 및 팀 챌린지 9위" width="720"/>
