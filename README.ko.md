@@ -53,11 +53,7 @@
   |---|---|:---:|:---:|:---:|:---:|
   | [Kaggriculture](https://www.kaggle.com/competitions/kaggriculture) | Featured Simulation Competition, 농장 시뮬레이션에서 수입을 극대화하는 AI 에이전트 대결 | 508/10148 | 5.0% | 동메달 | 종료 |
   | [RSNA Knee Abnormality Detection](https://www.kaggle.com/competitions/rsna-knee-abnormality-detection) | Research Code Competition, 다중 모달 영상 데이터로 무릎 이상 소견을 검출하는 모델 | 268/6300 | 4.3% | 은메달 | 종료 |
-  | [Predicting Credit Card Fraud](https://www.kaggle.com/competitions/playground-series-s6e11) | Playground Series Season 6 Episode 11, 신용카드 사기 거래 예측 모델 | 116/3768 | 3.1% | - | 종료 |
   | [Predicting Electric Vehicle Purchases](https://www.kaggle.com/competitions/playground-series-s6e9) | Playground Series Season 6 Episode 9, 전기차 구매 여부 예측 모델 | 21/3575 | 0.6% | - | 종료 |
-  | [Predicting F1 Pit Stops](https://www.kaggle.com/competitions/playground-series-s6e5) | Playground Series Season 6 Episode 5, F1 그랑프리 피트스톱 횟수 예측 모델 | 222/3022 | 7.3% | - | 종료 |
-  | [KOAI 2026 국가대표 선발전 P1](https://www.kaggle.com/competitions/koai-2026-p-1) | 한국인공지능올림피아드 국가대표 선발전, 구독 서비스 이탈 예측 | 2/11 | - | - | 종료 |
-  | [KOAI 2026 국가대표 선발전 P4](https://www.kaggle.com/competitions/koai-2026-p-4) | 한국인공지능올림피아드 국가대표 선발전, 대출 부도 위험 예측 | 5/11 | - | - | 종료 |
 
   <details><summary>$\color{#0969da}{\textsf{증빙보기}}$</summary>
 
