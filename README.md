@@ -35,22 +35,7 @@
   <a href="https://safedrive.ai.kr"><img src="./projects/qr-safedrive.png" alt="QR code linking to safedrive.ai.kr" width="150"/></a>
 
 
-### ② Building a Chess Evaluation Function for Low-Spec Environments: Implementing and Validating a PST/NNUE Hybrid
-- **Overview** — Implemented a hybrid evaluation function that blends PST with a self-trained NNUE at ratio r, and verified through self-play and live games on lichess that it is the best configuration for low-spec environments
-  <br>Packaged as a single executable that runs without internet or installation, and distributed for Windows, Linux, and macOS
-- **Repository** — [https://github.com/goodpjw2008/Project_AI-ChessBot-Hybrid](https://github.com/goodpjw2008/Project_AI-ChessBot-Hybrid)
-- **Download "Chess for Everyone"** — [Windows (x64)](https://github.com/goodpjw2008/goodpjw2008/raw/main/download/allchess-windows-x64.zip) · [Linux (x64)](https://github.com/goodpjw2008/goodpjw2008/raw/main/download/allchess-linux-x64.tar.gz) · [Linux (ARM64)](https://github.com/goodpjw2008/goodpjw2008/raw/main/download/allchess-linux-aarch64.tar.gz) · [macOS (Intel · Apple Silicon)](https://github.com/goodpjw2008/goodpjw2008/raw/main/download/allchess-macos.tar.gz)
-
-### ③ Exploring AI and Algorithms for Chess (Improving Search Algorithms and the PST Model)
-- **Overview** — Improved heuristic algorithms for a chess AI, including BFS, Minimax, and α-β pruning, improved the PST evaluation model, and compared performance
-- **Repository** — [https://github.com/goodpjw2008/Project_AI-ChessBot-PST](https://github.com/goodpjw2008/Project_AI-ChessBot-PST)
-
-### ④ Building Two AI Bots and Reaching Top Ranks on an International Platform
-- **Overview** — With two self-designed AI bots on CodinGame, a global AI and coding bot competition platform, ranked #1 in Korea and in the global top 0.2%, reaching Legend tier in both the AI and Coding Speed categories
-- **Project report (Korean)** — [AI_봇_2종_구현_및_국제_플랫폼_최상위권_성적_달성.pdf](./projects/AI_봇_2종_구현_및_국제_플랫폼_최상위권_성적_달성.pdf)
-- **Repository** — [https://github.com/goodpjw2008/Project_AI-Bots-CodinGame](https://github.com/goodpjw2008/Project_AI-Bots-CodinGame)
-
-### ⑤ 🏅 Kaggle Notebooks Master · Ranked 59th Worldwide (Top 0.1%) · as of Dec 6, 2026
+### ② 🏅 Kaggle Notebooks Master · Ranked 59th Worldwide (Top 0.1%) · as of Dec 6, 2026
 - [Kaggle profile (goodpjw2008)](https://www.kaggle.com/goodpjw2008) — Notebooks Master 59/56,822 (top 0.1%; 2 gold · 12 silver · 12 bronze medals), Datasets Expert 253/12,544 (top 2.0%; 3 bronze medals), Competitions Expert 2,751/229,057 (top 1.2%; 1 silver · 1 bronze medal)
 
   <img src="./projects/Kaggle_Profile_20261206.png" alt="Kaggle profile goodpjw2008" width="720"/>
@@ -98,6 +83,21 @@
   <img src="./projects/Kaggle_KOAI_2026_P4.png" alt="Kaggle KOAI 2026 National Team Selection P4" width="720"/>
 
   </details>
+
+### ③ Building a Chess Evaluation Function for Low-Spec Environments: Implementing and Validating a PST/NNUE Hybrid
+- **Overview** — Implemented a hybrid evaluation function that blends PST with a self-trained NNUE at ratio r, and verified through self-play and live games on lichess that it is the best configuration for low-spec environments
+  <br>Packaged as a single executable that runs without internet or installation, and distributed for Windows, Linux, and macOS
+- **Repository** — [https://github.com/goodpjw2008/Project_AI-ChessBot-Hybrid](https://github.com/goodpjw2008/Project_AI-ChessBot-Hybrid)
+- **Download "Chess for Everyone"** — [Windows (x64)](https://github.com/goodpjw2008/goodpjw2008/raw/main/download/allchess-windows-x64.zip) · [Linux (x64)](https://github.com/goodpjw2008/goodpjw2008/raw/main/download/allchess-linux-x64.tar.gz) · [Linux (ARM64)](https://github.com/goodpjw2008/goodpjw2008/raw/main/download/allchess-linux-aarch64.tar.gz) · [macOS (Intel · Apple Silicon)](https://github.com/goodpjw2008/goodpjw2008/raw/main/download/allchess-macos.tar.gz)
+
+### ④ Exploring AI and Algorithms for Chess (Improving Search Algorithms and the PST Model)
+- **Overview** — Improved heuristic algorithms for a chess AI, including BFS, Minimax, and α-β pruning, improved the PST evaluation model, and compared performance
+- **Repository** — [https://github.com/goodpjw2008/Project_AI-ChessBot-PST](https://github.com/goodpjw2008/Project_AI-ChessBot-PST)
+
+### ⑤ Building Two AI Bots and Reaching Top Ranks on an International Platform
+- **Overview** — With two self-designed AI bots on CodinGame, a global AI and coding bot competition platform, ranked #1 in Korea and in the global top 0.2%, reaching Legend tier in both the AI and Coding Speed categories
+- **Project report (Korean)** — [AI_봇_2종_구현_및_국제_플랫폼_최상위권_성적_달성.pdf](./projects/AI_봇_2종_구현_및_국제_플랫폼_최상위권_성적_달성.pdf)
+- **Repository** — [https://github.com/goodpjw2008/Project_AI-Bots-CodinGame](https://github.com/goodpjw2008/Project_AI-Bots-CodinGame)
 
 ### ⑥ An Online Coding Learning Platform with an AI Coding Tutor
 - **Overview** — Developed an online judge (OJ) learning platform for middle and high school students, supported by a generative AI coding tutor

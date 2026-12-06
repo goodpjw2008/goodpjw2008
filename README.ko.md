@@ -35,22 +35,7 @@
   <a href="https://safedrive.ai.kr"><img src="./projects/qr-safedrive.png" alt="safedrive.ai.kr 로 바로 가는 QR코드" width="150"/></a>
 
 
-### ② 저사양 환경을 위한 체스 평가함수 구성: PST/NNUE 하이브리드의 구현과 성능 검증
-- **주요내용** — PST와 직접 학습한 NNUE를 비율 r 로 섞는 하이브리드 평가함수를 구현하고, 자체 대국과 lichess 실전 대국으로 저사양 환경에서 가장 나은 구성임을 검증
-  <br>인터넷·설치 없이 동작하는 단일 실행파일로 만들어 윈도우·리눅스·macOS에 배포
-- **저장소** — [https://github.com/goodpjw2008/Project_AI-ChessBot-Hybrid](https://github.com/goodpjw2008/Project_AI-ChessBot-Hybrid)
-- **모두의 체스 다운로드** — [Windows (x64)](https://github.com/goodpjw2008/goodpjw2008/raw/main/download/allchess-windows-x64.zip) · [Linux (x64)](https://github.com/goodpjw2008/goodpjw2008/raw/main/download/allchess-linux-x64.tar.gz) · [Linux (ARM64)](https://github.com/goodpjw2008/goodpjw2008/raw/main/download/allchess-linux-aarch64.tar.gz) · [macOS (Intel·Apple Silicon)](https://github.com/goodpjw2008/goodpjw2008/raw/main/download/allchess-macos.tar.gz)
-
-### ③ 체스에 관한 인공지능과 알고리즘 탐구(탐색 알고리즘 및 PST 모델 개선)
-- **주요내용** — 체스 인공지능에 BFS·Minimax·α-β 가지치기 등 휴리스틱 알고리즘을 개선하고 PST 평가 모델을 개선하여 성능을 비교
-- **저장소** — [https://github.com/goodpjw2008/Project_AI-ChessBot-PST](https://github.com/goodpjw2008/Project_AI-ChessBot-PST)
-
-### ④ AI 봇 2종 구현 및 국제 플랫폼 최상위권 성적 달성
-- **주요내용** — 글로벌 AI·코딩 Bot 경진 플랫폼 CodinGame에서 직접 설계한 AI 봇 2종으로 한국 1위, 글로벌 Top 0.2% 달성, AI 부문과 Coding Speed 부문에서 Legend 등급
-- **프로젝트보고서** — [AI_봇_2종_구현_및_국제_플랫폼_최상위권_성적_달성.pdf](./projects/AI_봇_2종_구현_및_국제_플랫폼_최상위권_성적_달성.pdf)
-- **저장소** — [https://github.com/goodpjw2008/Project_AI-Bots-CodinGame](https://github.com/goodpjw2008/Project_AI-Bots-CodinGame)
-
-### ⑤ 🏅 Kaggle Notebooks Master(캐글 마스터) · 전 세계 59위(상위 0.1%) · 2026.12.6 기준
+### ② 🏅 Kaggle Notebooks Master(캐글 마스터) · 전 세계 59위(상위 0.1%) · 2026.12.6 기준
 - [Kaggle 프로필 (goodpjw2008)](https://www.kaggle.com/goodpjw2008) — Notebooks Master 59/56,822 (상위 0.1%, 금메달 2개 · 은메달 12개 · 동메달 12개), Datasets Expert 253/12,544 (상위 2.0%, 동메달 3개), Competitions Expert 2,751/229,057 (상위 1.2%, 은메달 1개 · 동메달 1개)
 
   <img src="./projects/Kaggle_Profile_20261206.png" alt="Kaggle 프로필 goodpjw2008" width="720"/>
@@ -98,6 +83,21 @@
   <img src="./projects/Kaggle_KOAI_2026_P4.png" alt="Kaggle KOAI 2026 국가대표 선발전 P4" width="720"/>
 
   </details>
+
+### ③ 저사양 환경을 위한 체스 평가함수 구성: PST/NNUE 하이브리드의 구현과 성능 검증
+- **주요내용** — PST와 직접 학습한 NNUE를 비율 r 로 섞는 하이브리드 평가함수를 구현하고, 자체 대국과 lichess 실전 대국으로 저사양 환경에서 가장 나은 구성임을 검증
+  <br>인터넷·설치 없이 동작하는 단일 실행파일로 만들어 윈도우·리눅스·macOS에 배포
+- **저장소** — [https://github.com/goodpjw2008/Project_AI-ChessBot-Hybrid](https://github.com/goodpjw2008/Project_AI-ChessBot-Hybrid)
+- **모두의 체스 다운로드** — [Windows (x64)](https://github.com/goodpjw2008/goodpjw2008/raw/main/download/allchess-windows-x64.zip) · [Linux (x64)](https://github.com/goodpjw2008/goodpjw2008/raw/main/download/allchess-linux-x64.tar.gz) · [Linux (ARM64)](https://github.com/goodpjw2008/goodpjw2008/raw/main/download/allchess-linux-aarch64.tar.gz) · [macOS (Intel·Apple Silicon)](https://github.com/goodpjw2008/goodpjw2008/raw/main/download/allchess-macos.tar.gz)
+
+### ④ 체스에 관한 인공지능과 알고리즘 탐구(탐색 알고리즘 및 PST 모델 개선)
+- **주요내용** — 체스 인공지능에 BFS·Minimax·α-β 가지치기 등 휴리스틱 알고리즘을 개선하고 PST 평가 모델을 개선하여 성능을 비교
+- **저장소** — [https://github.com/goodpjw2008/Project_AI-ChessBot-PST](https://github.com/goodpjw2008/Project_AI-ChessBot-PST)
+
+### ⑤ AI 봇 2종 구현 및 국제 플랫폼 최상위권 성적 달성
+- **주요내용** — 글로벌 AI·코딩 Bot 경진 플랫폼 CodinGame에서 직접 설계한 AI 봇 2종으로 한국 1위, 글로벌 Top 0.2% 달성, AI 부문과 Coding Speed 부문에서 Legend 등급
+- **프로젝트보고서** — [AI_봇_2종_구현_및_국제_플랫폼_최상위권_성적_달성.pdf](./projects/AI_봇_2종_구현_및_국제_플랫폼_최상위권_성적_달성.pdf)
+- **저장소** — [https://github.com/goodpjw2008/Project_AI-Bots-CodinGame](https://github.com/goodpjw2008/Project_AI-Bots-CodinGame)
 
 ### ⑥ AI 코딩 선생님과 함께하는 온라인 코딩 학습 플랫폼 구현
 - **주요내용** — 생성형 AI 코딩 선생님이 도와주는 중·고등학생용 온라인 저지(OJ) 학습 플랫폼 개발
