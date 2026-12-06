@@ -1,4 +1,4 @@
-**한국어** | [English](./README.en.md)
+[English](./README.md) | **한국어**
 
 # AI 활동 포트폴리오
 

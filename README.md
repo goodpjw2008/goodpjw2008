@@ -1,4 +1,4 @@
-[한국어](./README.md) | **English**
+**English** | [한국어](./README.ko.md)
 
 # AI Activity Portfolio
 
