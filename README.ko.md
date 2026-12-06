@@ -28,11 +28,18 @@
 
   <img src="./awards/aisw_highschool_contest_grand_prize_2026.jpg" alt="2026 대한민국 고등학생 AI·SW 개발 공모전 대상 기념촬영" width="700"/>
 
-- **저장소** — [https://github.com/goodpjw2008/Project_AI-SafeDriveLevelup](https://github.com/goodpjw2008/Project_AI-SafeDriveLevelup)
-- **서비스 주소** — [https://safedrive.ai.kr](https://safedrive.ai.kr)
-- **QR코드** — 휴대폰 카메라로 찍으면 설치 없이 바로 연습할 수 있습니다
+- **바로가기**
 
-  <a href="https://safedrive.ai.kr"><img src="./projects/qr-safedrive.png" alt="safedrive.ai.kr 로 바로 가는 QR코드" width="150"/></a>
+  <table>
+  <tr>
+  <td>
+  <b>저장소</b> — <a href="https://github.com/goodpjw2008/Project_AI-SafeDriveLevelup">https://github.com/goodpjw2008/Project_AI-SafeDriveLevelup</a><br>
+  <b>서비스 주소</b> — <a href="https://safedrive.ai.kr">https://safedrive.ai.kr</a><br>
+  <b>QR코드</b> — 휴대폰 카메라로 찍으면 설치 없이 바로 연습할 수 있습니다
+  </td>
+  <td><a href="https://safedrive.ai.kr"><img src="./projects/qr-safedrive.png" alt="safedrive.ai.kr 로 바로 가는 QR코드" width="110"/></a></td>
+  </tr>
+  </table>
 
 
 ### ② 🏅 Kaggle Notebooks Master(캐글 마스터) · 전 세계 59위(상위 0.1%) · 2026.12.6 기준

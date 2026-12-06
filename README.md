@@ -28,11 +28,18 @@
 
   <img src="./awards/aisw_highschool_contest_grand_prize_2026.jpg" alt="Grand Prize winners, 2026 Korea High School AI·SW Development Contest" width="700"/>
 
-- **Repository** — [https://github.com/goodpjw2008/Project_AI-SafeDriveLevelup](https://github.com/goodpjw2008/Project_AI-SafeDriveLevelup)
-- **Service** — [https://safedrive.ai.kr](https://safedrive.ai.kr)
-- **QR code** — Scan with your phone camera to start practicing right away, no installation needed
+- **Links**
 
-  <a href="https://safedrive.ai.kr"><img src="./projects/qr-safedrive.png" alt="QR code linking to safedrive.ai.kr" width="150"/></a>
+  <table>
+  <tr>
+  <td>
+  <b>Repository</b> — <a href="https://github.com/goodpjw2008/Project_AI-SafeDriveLevelup">https://github.com/goodpjw2008/Project_AI-SafeDriveLevelup</a><br>
+  <b>Service</b> — <a href="https://safedrive.ai.kr">https://safedrive.ai.kr</a><br>
+  <b>QR code</b> — Scan with your phone camera to start practicing right away, no installation needed
+  </td>
+  <td><a href="https://safedrive.ai.kr"><img src="./projects/qr-safedrive.png" alt="QR code linking to safedrive.ai.kr" width="110"/></a></td>
+  </tr>
+  </table>
 
 
 ### ② 🏅 Kaggle Notebooks Master · Ranked 59th Worldwide (Top 0.1%) · as of Dec 6, 2026
