@@ -50,10 +50,10 @@
 - **Project report (Korean)** — [AI_봇_2종_구현_및_국제_플랫폼_최상위권_성적_달성.pdf](./projects/AI_봇_2종_구현_및_국제_플랫폼_최상위권_성적_달성.pdf)
 - **Repository** — [https://github.com/goodpjw2008/Project_AI-Bots-CodinGame](https://github.com/goodpjw2008/Project_AI-Bots-CodinGame)
 
-### ⑤ 🏅 Kaggle Notebooks Master · Ranked 69th Worldwide (Top 0.1%) and Competition Results (as of Nov 30, 2026)
-- [Kaggle profile (goodpjw2008)](https://www.kaggle.com/goodpjw2008) — Notebooks Master 69/56,948 (top 0.1%; 1 gold · 11 silver · 12 bronze medals), Datasets Expert 299/12,476 (top 2.4%; 3 bronze medals), Competitions Expert 3,330/224,214 (top 1.5%; 1 silver · 1 bronze medal)
+### ⑤ 🏅 Kaggle Notebooks Master · Ranked 59th Worldwide (Top 0.1%) and Competition Results (as of Dec 6, 2026)
+- [Kaggle profile (goodpjw2008)](https://www.kaggle.com/goodpjw2008) — Notebooks Master 59/56,822 (top 0.1%; 2 gold · 12 silver · 12 bronze medals), Datasets Expert 253/12,544 (top 2.0%; 3 bronze medals), Competitions Expert 2,751/229,057 (top 1.2%; 1 silver · 1 bronze medal)
 
-  <img src="./projects/Kaggle_Profile_20261130.png" alt="Kaggle profile goodpjw2008" width="720"/>
+  <img src="./projects/Kaggle_Profile_20261206.png" alt="Kaggle profile goodpjw2008" width="720"/>
 
 - Major competition results
 
