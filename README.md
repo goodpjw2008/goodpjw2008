@@ -121,9 +121,7 @@
 ### ② 2026 — 3rd International Olympiad in Artificial Intelligence (IOAI): Individual Bronze Medal · 9th in Team Challenge
 - International Olympiad in Artificial Intelligence (Aug 2–8, 2026, Astana, Kazakhstan); bronze medal in the individual contest, Korean delegation 9th in the team challenge
 
-<img src="./awards/ioai_bronze_medel.png" alt="IOAI 2026 Korean delegation" width="720"/>
-
-<img src="./awards/ioai_bronze_medal3.png" alt="IOAI 2026 individual photo with the Korean flag" width="458"/>
+<img src="./awards/ioai_group_photo_2026.jpg" alt="IOAI 2026 Korean delegation" width="49%"/> <img src="./awards/ioai_flag_photo_2026.jpg" alt="IOAI 2026 individual photo with the Korean flag" width="49%"/>
 
 <details><summary>$\color{#0969da}{\textsf{View evidence}}$</summary>
 

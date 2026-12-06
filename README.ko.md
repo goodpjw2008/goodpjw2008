@@ -121,9 +121,7 @@
 ### ② 2026 — 제3회 국제인공지능올림피아드(IOAI) 개인전 동메달 · 팀 챌린지 9위
 - International Olympiad in Artificial Intelligence (2026.8.2~8.8, 카자흐스탄 아스타나), 개인전 동메달, 팀 챌린지 한국 대표단 9위
 
-<img src="./awards/ioai_bronze_medel.png" alt="IOAI 2026 대한민국 대표단" width="720"/>
-
-<img src="./awards/ioai_bronze_medal3.png" alt="IOAI 2026 태극기 개인 사진" width="458"/>
+<img src="./awards/ioai_group_photo_2026.jpg" alt="IOAI 2026 대한민국 대표단" width="49%"/> <img src="./awards/ioai_flag_photo_2026.jpg" alt="IOAI 2026 태극기 개인 사진" width="49%"/>
 
 <details><summary>$\color{#0969da}{\textsf{증빙보기}}$</summary>
 
