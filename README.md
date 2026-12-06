@@ -61,7 +61,7 @@
   |---|---|:---:|:---:|:---:|:---:|
   | [Kaggriculture](https://www.kaggle.com/competitions/kaggriculture) | Featured Simulation Competition; AI agents compete to maximize income in a farming simulation | 508/10148 | 5.0% | Bronze | Ended |
   | [RSNA Knee Abnormality Detection](https://www.kaggle.com/competitions/rsna-knee-abnormality-detection) | Research Code Competition; a model that detects knee abnormalities from multimodal imaging data | 268/6300 | 4.3% | Silver | Ended |
-  | [Predicting Airline Satisfaction](https://www.kaggle.com/competitions/playground-series-s6e10) | Playground Series Season 6 Episode 10; predicting airline passenger satisfaction | 46/2644 | 1.7% | - | Ongoing |
+  | [Predicting Credit Card Fraud](https://www.kaggle.com/competitions/playground-series-s6e11) | Playground Series Season 6 Episode 11; predicting fraudulent credit card transactions | 116/3768 | 3.1% | - | Ended |
   | [Predicting Electric Vehicle Purchases](https://www.kaggle.com/competitions/playground-series-s6e9) | Playground Series Season 6 Episode 9; predicting whether a customer buys an electric vehicle | 21/3575 | 0.6% | - | Ended |
   | [Predicting F1 Pit Stops](https://www.kaggle.com/competitions/playground-series-s6e5) | Playground Series Season 6 Episode 5; predicting the number of pit stops in F1 Grands Prix | 222/3022 | 7.3% | - | Ended |
   | [KOAI 2026 National Team Selection P1](https://www.kaggle.com/competitions/koai-2026-p-1) | Korea AI Olympiad national team selection; predicting subscription service churn | 2/11 | - | - | Ended |
@@ -77,9 +77,9 @@
 
   <img src="./projects/Kaggle_RSNA_Knee_20261028.png" alt="Kaggle RSNA Knee Abnormality Detection" width="390"/>
 
-  **Predicting Airline Satisfaction**
+  **Predicting Credit Card Fraud**
 
-  <img src="./projects/Kaggle_Predicting_Airline.png" alt="Kaggle Predicting Airline Satisfaction" width="333"/>
+  <img src="./projects/Kaggle_Predicting_Credit_Card_Fraud.png" alt="Kaggle Predicting Credit Card Fraud" width="720"/>
 
   **Predicting Electric Vehicle Purchases**
 
