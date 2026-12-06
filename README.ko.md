@@ -50,7 +50,7 @@
 - **프로젝트보고서** — [AI_봇_2종_구현_및_국제_플랫폼_최상위권_성적_달성.pdf](./projects/AI_봇_2종_구현_및_국제_플랫폼_최상위권_성적_달성.pdf)
 - **저장소** — [https://github.com/goodpjw2008/Project_AI-Bots-CodinGame](https://github.com/goodpjw2008/Project_AI-Bots-CodinGame)
 
-### ⑤ 🏅 Kaggle Notebooks Master · 전 세계 59위 (2026.12.6 기준)
+### ⑤ 🏅 Kaggle Notebooks Master(캐글 마스터) · 전 세계 59위(상위 0.1%) · 2026.12.6 기준
 - [Kaggle 프로필 (goodpjw2008)](https://www.kaggle.com/goodpjw2008) — Notebooks Master 59/56,822 (상위 0.1%, 금메달 2개 · 은메달 12개 · 동메달 12개), Datasets Expert 253/12,544 (상위 2.0%, 동메달 3개), Competitions Expert 2,751/229,057 (상위 1.2%, 은메달 1개 · 동메달 1개)
 
   <img src="./projects/Kaggle_Profile_20261206.png" alt="Kaggle 프로필 goodpjw2008" width="720"/>
